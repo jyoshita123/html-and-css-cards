@@ -1,0 +1,55 @@
+.card{
+    height:350px;
+    width:300px;
+    border:5px solid aqua;
+    border-radius:50px;
+    box-shadow:10px;
+    position: relative;
+    overflow: hidden;
+}
+.circle{
+    width: 260px;
+    height: 260px;
+    background-color:aqua;
+    position: absolute;
+    top:-100px;
+    left:-80px;
+    border-radius:50%;
+    object-fit:over;
+    z-index:0;
+    
+}
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding-top:70px;
+    background-color: black;
+    height:470px;
+}
+.image{
+    border-radius:100%;
+    padding-top:20px;
+    position:relative;
+    z-index:1;
+    border-radius:100%;
+}
+.image1{
+    padding-top:15px;
+    padding-bottom:20px;
+    position:relative;
+    z-index:1;
+    
+}
+h3{
+    color:white;
+    margin:0px;
+    position:relative;
+    z-index:1;
+}
+.btn{
+    border-radius:30px;
+    cursor: pointer;
+    position:relative;
+    z-index:1;
+}
